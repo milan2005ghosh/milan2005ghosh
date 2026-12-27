@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋, I'm Milan Ghosh
 
 <!--
 **milan2005ghosh/milan2005ghosh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
